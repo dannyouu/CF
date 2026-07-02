@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+## IDE
+.idea/
+.vscode/
+
+## Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+## OS
+.DS_Store
+Thumbs.db
+
+# Centralized build output
+artifacts/

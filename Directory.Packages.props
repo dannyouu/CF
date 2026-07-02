@@ -1,0 +1,10 @@
+<Project>
+  <!--
+    Package versions are kept directly in each project file.
+    Keeping this explicit makes the solution independent from any
+    Directory.Packages.props file that may exist in a parent folder.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+</Project>

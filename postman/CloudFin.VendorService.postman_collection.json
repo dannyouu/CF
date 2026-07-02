@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "CloudFin Vendor Service (.NET 10)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://localhost:7141"
+    },
+    {
+      "key": "vendorId",
+      "value": "postman-vendor-1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Get all vendors",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/vendors"
+      }
+    },
+    {
+      "name": "Get vendor",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/vendors/{{vendorId}}"
+      }
+    },
+    {
+      "name": "Create vendor",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"{{vendorId}}\",\n  \"name\": \"Postman Vendor\",\n  \"address\": \"Sofia\"\n}"
+        },
+        "url": "{{baseUrl}}/api/vendors"
+      }
+    },
+    {
+      "name": "Update vendor",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Updated Postman Vendor\",\n  \"address\": \"Plovdiv\"\n}"
+        },
+        "url": "{{baseUrl}}/api/vendors/{{vendorId}}"
+      }
+    },
+    {
+      "name": "Delete vendor",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/vendors/{{vendorId}}"
+      }
+    }
+  ]
+}

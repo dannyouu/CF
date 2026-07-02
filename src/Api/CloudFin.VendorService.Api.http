@@ -1,0 +1,35 @@
+@baseUrl = https://localhost:7141
+@vendorId = api-test-1
+
+GET {{baseUrl}}/api/vendors
+Accept: application/json
+
+###
+
+GET {{baseUrl}}/api/vendors/1
+Accept: application/json
+
+###
+
+POST {{baseUrl}}/api/vendors
+Content-Type: application/json
+
+{
+  "id": "{{vendorId}}",
+  "name": "API Test Vendor",
+  "address": "Sofia"
+}
+
+###
+
+PUT {{baseUrl}}/api/vendors/{{vendorId}}
+Content-Type: application/json
+
+{
+  "name": "Updated API Test Vendor",
+  "address": "Plovdiv"
+}
+
+###
+
+DELETE {{baseUrl}}/api/vendors/{{vendorId}}
